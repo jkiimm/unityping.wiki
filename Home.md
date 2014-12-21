@@ -37,32 +37,6 @@ $('.foo').unitypi({
 각 문장을 지우기 전 지연시간을 설정합니다. (단위: milliseconds)
 </dd>
 
-<dt>cursor : String (default <code>'|'</code>)</dt>
-<dd>
-먼저 아래 CSS 코드를 여러분의 CSS파일에 넣어주세요.
-<pre>
-#blinker{
-    -webkit-animation: blink 1.2s step-end infinite;
-    -moz-animation: blink 1.2s step-end infinite;
-    animation: blink 1.2s step-end infinite;
-}
-@keyframes blink {
-    from, to { opacity: 0; }
-    50% { opacity: 1; }
-}
-@-webkit-keyframes blink {
-    from, to { opacity: 0; }
-    50% { opacity: 1; }
-}
-@-moz-keyframes blink {
-    from, to { opacity: 0; }
-    50% { opacity: 1; }
-}
-</pre>
-타이핑할때 깜빡이는 커서 모양을 설정합니다. 커서의 범용적인 모양인 <code>'|'</code>, <code>'_'</code>을 추천합니다.<br>
-위 두가지 문자는 추천할 뿐이지, 개성있는 커서 모양을 만들고 싶은 분들은 다른 모양을 string으로 설정하시면 됩니다.
-</dd>
-
 <dt>eachTyping : function(string, posObj)</dt>
 <dd>
 타이핑 할 때마다의 해당 callback-function을 호출합니다.
