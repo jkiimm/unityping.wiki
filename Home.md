@@ -19,7 +19,7 @@ $('.foo').unitypi({
 
 <dt>typingSpeed : Number (default <code>200</code>)</dt>
 <dd>
-타자 속도를 입력합니다. <code>typingSpeed</code>의 단위는 milliseconds기준이 아닌 <strong>CPM(characters per minutes)</strong>을 기준으로 합니다.
+타자 속도를 입력합니다. <code>typingSpeed</code>의 단위는 milliseconds기준이 아닌 <strong>CPM(Characters per Minute)</strong>을 기준으로 합니다.
 </dd>
 
 <dt>startDelay : Number (default <code>0</code>)</dt>
