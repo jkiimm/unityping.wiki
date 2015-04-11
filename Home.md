@@ -1,10 +1,10 @@
-Welcome to the **UNITYPI** wiki!  
+Welcome to the **Unityping** wiki!  
 해당 문서는 사용법에 대해서 기술되어 있습니다.
 
 ## Options
 **기본사용예제**
 ```javascript
-$('.foo').unitypi({
+$('.foo').unityping({
     string: [ '안녕하세요.', '반갑습니다.', '수고하세요.']
 });
 ```
